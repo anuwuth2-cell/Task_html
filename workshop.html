@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Workshop 2026</title>
+
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-100 text-slate-800">
+
+    <!-- 1. Navigation Bar -->
+    <nav class="bg-slate-900 text-white px-6 py-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <h1 class="text-xl font-bold">
+                IT Workshop 2026
+            </h1>
+
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#details" class="hover:text-sky-400">รายละเอียดอบรม</a>
+                <a href="#courses" class="hover:text-sky-400">หัวข้อบรรยาย</a>
+                <a href="#register" class="hover:text-sky-400">ลงทะเบียน</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- 2. Hero Header -->
+    <header id="details" class="bg-gradient-to-r from-blue-700 to-indigo-800 text-white text-center px-6 py-20">
+
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            อบรมเชิงปฏิบัติการ
+        </h2>
+
+        <h3 class="text-2xl md:text-3xl font-bold mb-4">
+            พัฒนาเว็บแอปพลิเคชันยุคใหม่ด้วย Full-Stack
+        </h3>
+
+        <p class="text-blue-100 mb-8">
+            เรียนรู้เทคโนโลยีสารสนเทศและฝึกปฏิบัติการพัฒนาเว็บไซต์
+            เพื่อเตรียมความพร้อมสู่โลกการทำงานยุคดิจิทัล
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-3">
+            <span class="bg-white/20 px-4 py-2 rounded-full">
+                วันที่ 20 ธันวาคม 2569
+            </span>
+
+            <span class="bg-white/20 px-4 py-2 rounded-full">
+                วิทยาลัยเทคนิคสุราษฎร์ธานี
+            </span>
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 py-12">
+
+        <!-- 3. Course Cards -->
+        <section id="courses" class="mb-16">
+
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-8">
+                หัวข้อที่เปิดอบรม
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+                <article class="bg-white rounded-xl shadow-md border p-6 hover:shadow-lg hover:-translate-y-1 transition">
+
+                    <span class="bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full">
+                        ระดับพื้นฐาน
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-5 mb-3">
+                        ฐานข้อมูลสมัยใหม่
+                    </h3>
+
+                    <p class="text-slate-600 mb-4">
+                        Modern Database Design
+                    </p>
+
+                    <p class="text-slate-500">
+                        เรียนรู้การออกแบบฐานข้อมูล การจัดเก็บข้อมูล และการจัดการข้อมูลอย่างเป็นระบบ
+                    </p>
+
+                </article>
+
+
+                <!-- Card 2 -->
+                <article class="bg-white rounded-xl shadow-md border p-6 hover:shadow-lg hover:-translate-y-1 transition">
+
+                    <span class="bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">
+                        ระดับปานกลาง
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-5 mb-3">
+                        การพัฒนาส่วนหน้า
+                    </h3>
+
+                    <p class="text-slate-600 mb-4">
+                        Frontend with Tailwind CSS
+                    </p>
+
+                    <p class="text-slate-500">
+                        ฝึกสร้างหน้าเว็บไซต์ด้วย HTML และตกแต่งเว็บไซต์ด้วย Tailwind CSS
+                    </p>
+
+                </article>
+
+
+                <!-- Card 3 -->
+                <article class="bg-white rounded-xl shadow-md border p-6 hover:shadow-lg hover:-translate-y-1 transition">
+
+                    <span class="bg-red-100 text-red-700 text-sm px-3 py-1 rounded-full">
+                        ระดับสูง
+                    </span>
+
+                    <h3 class="text-xl font-bold mt-5 mb-3">
+                        การสร้างระบบหลังบ้าน
+                    </h3>
+
+                    <p class="text-slate-600 mb-4">
+                        Back-End API Development
+                    </p>
+
+                    <p class="text-slate-500">
+                        เรียนรู้การพัฒนา API การรับส่งข้อมูล และการเชื่อมต่อฐานข้อมูล
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- 4. Registration Form -->
+        <section id="register" class="max-w-3xl mx-auto bg-white p-6 md:p-8 rounded-2xl shadow-md">
+
+            <h2 class="text-2xl font-bold text-center mb-2">
+                ลงทะเบียนเข้าร่วมอบรม
+            </h2>
+
+            <p class="text-center text-slate-500 mb-8">
+                IT Workshop 2026
+            </p>
+
+            <form action="#" method="post">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                    <!-- Student ID -->
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            รหัสนักศึกษา *
+                        </label>
+
+                        <input
+                            type="text"
+                            name="student_id"
+                            placeholder="กรอกรหัสนักศึกษา"
+                            required
+                            class="w-full border border-slate-300 rounded-lg p-3 focus:outline-none focus:border-blue-600"
+                        >
+                    </div>
+
+
+                    <!-- Full Name -->
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            ชื่อ-นามสกุล *
+                        </label>
+
+                        <input
+                            type="text"
+                            name="fullname"
+                            placeholder="กรอกชื่อ-นามสกุล"
+                            required
+                            class="w-full border border-slate-300 rounded-lg p-3 focus:outline-none focus:border-blue-600"
+                        >
+                    </div>
+
+
+                    <!-- Email -->
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            อีเมลติดต่อ
+                        </label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            class="w-full border border-slate-300 rounded-lg p-3 focus:outline-none focus:border-blue-600"
+                        >
+                    </div>
+
+
+                    <!-- Education Level -->
+                    <div>
+                        <label class="block mb-2 font-medium">
+                            ระดับชั้น
+                        </label>
+
+                        <select
+                            name="level"
+                            class="w-full border border-slate-300 rounded-lg p-3 focus:outline-none focus:border-blue-600"
+                        >
+                            <option value="">เลือกระดับชั้น</option>
+                            <option>ปวช.1</option>
+                            <option>ปวช.2</option>
+                            <option>ปวช.3</option>
+                            <option>ปวส.1</option>
+                            <option>ปวส.2</option>
+                        </select>
+                    </div>
+
+
+                    <!-- Course Selection -->
+                    <div class="md:col-span-2">
+
+                        <label class="block mb-2 font-medium">
+                            หัวข้อที่ต้องการเข้าอบรม
+                        </label>
+
+                        <select
+                            name="course"
+                            class="w-full border border-slate-300 rounded-lg p-3 focus:outline-none focus:border-blue-600"
+                        >
+                            <option value="">เลือกหัวข้ออบรม</option>
+                            <option>ฐานข้อมูลสมัยใหม่</option>
+                            <option>การพัฒนาส่วนหน้า</option>
+                            <option>การสร้างระบบหลังบ้าน</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Buttons -->
+                <div class="flex flex-wrap gap-3 mt-8">
+
+                    <button
+                        type="submit"
+                        class="flex-1 bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 cursor-pointer transition"
+                    >
+                        ยืนยันการลงทะเบียน
+                    </button>
+
+                    <button
+                        type="reset"
+                        class="flex-1 bg-slate-200 text-slate-700 py-3 rounded-lg hover:bg-slate-300 cursor-pointer transition"
+                    >
+                        ล้างข้อมูล
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- 5. Footer -->
+    <footer class="bg-slate-900 text-white text-center py-6 px-4">
+
+        <p>
+            © 2026 แผนกวิชาเทคโนโลยีสารสนเทศ
+        </p>
+
+        <p class="text-slate-400 mt-2">
+            วิทยาลัยเทคนิคสุราษฎร์ธานี
+        </p>
+
+    </footer>
+
+</body>
+</html>
